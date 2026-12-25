@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+third_party/
+artifacts/
+host_runner/trustinfer_host
+host_runner/trustinfer_ort
+ta_model_guard/ta/*.o
+ta_model_guard/ta/*.d
+ta_model_guard/ta/*.elf
+ta_model_guard/ta/*.dmp
+ta_model_guard/ta/*.map
+ta_model_guard/ta/*.ta
+ta_model_guard/ta/*.bin
