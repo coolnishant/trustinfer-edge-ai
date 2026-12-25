@@ -11,3 +11,6 @@ ta_model_guard/ta/*.dmp
 ta_model_guard/ta/*.map
 ta_model_guard/ta/*.ta
 ta_model_guard/ta/*.bin
+ta_model_guard/ta/.*.cmd
+ta_model_guard/ta/dyn_list
+ta_model_guard/ta/ta.lds

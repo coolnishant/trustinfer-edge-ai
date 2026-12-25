@@ -7,7 +7,7 @@
 | **Quantized Model Weights (`.tmodel`)** | Confidentiality (IP protection) & Integrity | Encrypted at rest (`AES-256-GCM`); decrypted only into ephemeral RAM |
 | **Model Encryption Key (MEK)** | Confidentiality | Provisioned into OP-TEE `TEE_STORAGE_PRIVATE` (HUK-derived wrapping) |
 | **Security Version Number (SVN)** | Integrity / Monotonicity | Stored in OP-TEE Secure Storage; blocks downgrade attacks |
-| **Inference Provenance** | Authenticity & Freshness | Bound via HMAC-SHA256 quote over `(model_sha256 || svn || nonce)` |
+| **Inference Provenance** | Authenticity & Freshness | Bound via HMAC-SHA256 quote over `(model_sha256 + svn + nonce)` |
 
 **Trust Boundary:** Normal World (Linux kernel, rootfs, `host_runner`, ONNX Runtime) is untrusted for storage and key custody. Only Secure World (`OP-TEE OS` + `ta_model_guard`) holds the MEK and persistent SVN counter.
 
